@@ -14,12 +14,12 @@
   ],
   "dependencies": {},
   "devDependencies": {
-    "glob": "~7.1.4",
+    "glob": "~15.0.8",
     "google-closure-compiler": "~20240317.0.0",
     "google-closure-deps": "^20210406.0.0",
     "google-closure-library": "~20200315.0.0",
     "gulp": "~5.0.0",
-    "jasmine": "~3.5.0"
+    "jasmine": "~3.6.1"
   },
   "scripts": {
     "build": "node ./node_modules/gulp/bin/gulp.js dist",
